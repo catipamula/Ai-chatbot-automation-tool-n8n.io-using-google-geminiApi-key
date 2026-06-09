@@ -93,11 +93,11 @@ Activate the workflow and begin chatting.
 
 ### Workflow Overview
 
-Aichatbot/1.png
+![Workflow](Aichatbot/1.png)
 
 ### Chatbot Response Demo
 
-Aichatbot/2.png.
-
-Aichatbot/3.png
+![Workflow](Aichatbot/2.png.)
+![Workflow](Aichatbot/3.png)
+![Workflow](Aichatbot/4.png)
 
