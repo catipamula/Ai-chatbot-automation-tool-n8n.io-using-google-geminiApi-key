@@ -56,6 +56,7 @@ AI Response
 
 ## ⚙️ Setup Instructions
 
+### 1. search on google
 
 ### 2. search in google n8n.io
 
